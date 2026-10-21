@@ -16,7 +16,7 @@ Finally, launch Yield Revealed by using the following command from the project's
 node server.js
 ```
 
-## Manual installation
+## Manual Installation
 Clone the repo:
 ```
 git clone https://github.com/codelao/Yield-Revealed.git

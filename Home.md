@@ -11,4 +11,4 @@ Random Forest model, which is currently being used for making decisions, achieve
 |-------------------|--------------------|--------------------|-------------------|
 |0.7485207100591716 | 0.7617791179796457 | 0.9382544103992572 | 0.8408570834200125|
 
-↑ This implies that predictions may not be accurate all the time and it is **not recommended to rely on this tool entirely**, especially if you are using it for serious purposes.
+↑ This implies that predictions may not be accurate all the time and you should **not rely on this tool entirely**, especially if you are using it for serious purposes. See the [Getting started](https://github.com/codelao/Yield-Revealed/wiki/Getting-started) chapter for more info regarding this.

@@ -1,8 +1,4 @@
 # Welcome to the Yield Revealed wiki!
-<p style="white-space: nowrap;">
- <img src="https://i.imgur.com/KSr8MqX.png" width="40%">
- <img src="https://i.imgur.com/SZcidXG.png" width="40%">
-</p>
 
 ## Description
 Yield Revealed is a tool that forecasts possible agricultural production outcomes using prediction model which was specifically trained for doing this.

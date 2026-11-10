@@ -17,4 +17,3 @@ You will also see **Prediction Confidence** (0–100%), which represents a calcu
 
 ## Issues
 If you are facing any type of error which you believe is a bug, please don't hesitate to [report the issue](https://github.com/codelao/Yield-Revealed/issues).<br>
-List of known errors:

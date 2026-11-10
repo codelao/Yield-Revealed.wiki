@@ -16,5 +16,5 @@ For a more comprehensive understanding of potential outcomes, try experimenting 
 You will also see **Prediction Confidence** (0–100%), which represents a calculated prediction probability score. For this type of forecasting, a confidence score of approximately 70% or higher can be considered relatively strong.
 
 ## Issues
-If you are facing any type of error which you believe is a bug - please, don't hesitate to [report the issue](https://github.com/codelao/Yield-Revealed/issues).<br>
+If you are facing any type of error which you believe is a bug, please don't hesitate to [report the issue](https://github.com/codelao/Yield-Revealed/issues).<br>
 List of known errors:

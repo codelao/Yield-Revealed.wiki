@@ -4,8 +4,8 @@ To generate forecasts for upcoming seasons, select the "**Current year**" checkb
 _Please note that predictions for the current and upcoming years may be less accurate because the model relies on historical data and cannot forecast future production with the same level of confidence._<br><br>
 Usage example:
 <p style="white-space: nowrap;">
- <img src="https://i.imgur.com/HbIaL0M.png" width="40%">
- <img src="https://i.imgur.com/dO1OPGr.png" width="40%">
+ <img src="https://i.imgur.com/5THhgYk.png" width="40%">
+ <img src="https://i.imgur.com/1LSB8E6.png" width="40%">
 </p>
 
 ## Understanding the results

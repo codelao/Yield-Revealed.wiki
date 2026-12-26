@@ -13,7 +13,7 @@ The model provides two possible outcomes: **High Production** or **Low Productio
 High and low production classifications do not necessarily indicate extreme outcomes. Even predictions that fall only slightly above or below the historical average will be assigned to one of these two categories. Therefore, these classifications should be interpreted as general indicators rather than definitive measures of production levels.
 For a more comprehensive understanding of potential outcomes, try experimenting with different input parameters and comparing the resulting predictions. This approach can help identify broader trends and explore a range of possible scenarios rather than relying on a single forecast.<br>
 
-You will also see **Prediction Confidence**, which indicates the maximum probability score. May be useful to determine to which extent the model leans toward the predicted class, but not something upon which you can base a strong judgement.
+You will also see **Prediction Confidence**, which indicates the maximum probability score. May be useful to determine to which extent the model leans toward the predicted class, but not something upon which you can form a strong judgement.
 
 ## Issues
 If you are facing any type of error which you believe is a bug, please don't hesitate to [report the issue](https://github.com/codelao/Yield-Revealed/issues).<br>
